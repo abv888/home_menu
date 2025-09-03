@@ -1,0 +1,20 @@
+# Core dependencies
+aiogram
+aiohttp
+python-dotenv
+
+# Scheduler
+APScheduler
+
+# Database (optional, for async operations)
+aiosqlite
+
+# Utils
+pydantic
+pytz
+
+# Development (optional)
+black
+flake8
+pytest
+pytest-asyncio
